@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basant Ballabh Bhatt | Shinobi Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Chakra Particle Canvas -->
+    <canvas id="chakra-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span class="konoha-symbol">🍃</span>
+            <span class="logo-text">KONOHA</span>
+        </div>
+        <ul class="nav-links">
+            <li class="nav-item active" onclick="showPage('home')">Home</li>
+            <li class="nav-item" onclick="showPage('character')">My Character</li>
+            <li class="nav-item" onclick="showPage('missions')">Missions</li>
+            <li class="nav-item" onclick="showPage('jutsu')">Jutsu</li>
+            <li class="nav-item" onclick="showPage('contact')">Contact</li>
+        </ul>
+        <div class="nav-indicator">
+            <div class="sharingan-mini"></div>
+        </div>
+    </nav>
+
+    <!-- Page 1: Home -->
+    <section id="home" class="page active">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="rank-badge">JONIN LEVEL</div>
+                <h1 class="hero-title glitch" data-text="BASANT BALLABH BHATT">BASANT BALLABH BHATT</h1>
+                <p class="hero-subtitle">Full Stack Shinobi | Code Ninja | Digital Strategist</p>
+                <div class="village-info">
+                    <span class="village-name">Hidden Leaf Village</span>
+                    <span class="separator">|</span>
+                    <span class="specialization">Web Development Division</span>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Missions Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">S-Rank</span>
+                        <span class="stat-label">Developer Class</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="showPage('character')">
+                    <span>View Profile</span>
+                    <div class="btn-chakra"></div>
+                </button>
+            </div>
+            <div class="hero-visual">
+                <div class="chakra-ring"></div>
+                <div class="chakra-ring second"></div>
+                <div class="chakra-ring third"></div>
+                <div class="ninja-silhouette">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M100 20 C60 20 40 50 40 80 C40 110 60 130 80 140 L80 180 L120 180 L120 140 C140 130 160 110 160 80 C160 50 140 20 100 20 Z" fill="#1a1a2e" stroke="#ff6b35" stroke-width="2"/>
+                        <circle cx="75" cy="70" r="8" fill="#ff0000"/>
+                        <circle cx="125" cy="70" r="8" fill="#ff0000"/>
+                        <path d="M85 100 Q100 110 115 100" stroke="#ff6b35" stroke-width="2" fill="none"/>
+                        <path d="M40 80 L20 60 L40 70 Z" fill="#2d3748"/>
+                        <path d="M160 80 L180 60 L160 70 Z" fill="#2d3748"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Explore the Ninja World</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Page 2: Character Profile -->
+    <section id="character" class="page">
+        <div class="character-container">
+            <h2 class="section-title">Shinobi Profile</h2>
+            
+            <div class="character-card">
+                <div class="character-left">
+                    <div class="character-avatar">
+                        <div class="avatar-inner">
+                            <div class="hair"></div>
+                            <div class="face">
+                                <div class="eyes">
+                                    <div class="eye left">
+                                        <div class="sharingan-eye">
+                                            <div class="tomoe"></div>
+                                            <div class="tomoe"></div>
+                                            <div class="tomoe"></div>
+                                        </div>
+                                    </div>
+                                    <div class="eye right">
+                                        <div class="sharingan-eye">
+                                            <div class="tomoe"></div>
+                                            <div class="tomoe"></div>
+                                            <div class="tomoe"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nose"></div>
+                                <div class="mouth"></div>
+                            </div>
+                            <div class="headband">
+                                <div class="headband-plate">
+                                    <div class="leaf-icon">🍃</div>
+                                    <div class="scratch-marks"></div>
+                                </div>
+                            </div>
+                            <div class="jacket-collar"></div>
+                        </div>
+                        <div class="avatar-glow"></div>
+                    </div>
+                    
+                    <div class="character-title">
+                        <h3>The Code Ninja</h3>
+                        <p class="nindo">"I never go back on my word, that's my ninja way!"</p>
+                        <div class="character-badges">
+                            <span class="badge">Jonin</span>
+                            <span class="badge">Sensor</span>
+                            <span class="badge">Strategist</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="character-right">
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="label">Name:</span>
+                            <span class="value">Basant Ballabh Bhatt</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Rank:</span>
+                            <span class="value rank-jonin">Jonin</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Village:</span>
+                            <span class="value">Hidden Leaf</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Age:</span>
+                            <span class="value">22</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Birthday:</span>
+                            <span class="value">October 10</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Blood Type:</span>
+                            <span class="value">O</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Height:</span>
+                            <span class="value">175 cm</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Weight:</span>
+                            <span class="value">68 kg</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Classification:</span>
+                            <span class="value">Sensor Type, Strategist</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Occupation:</span>
+                            <span class="value">Full Stack Developer</span>
+                        </div>
+                    </div>
+                    
+                    <div class="nature-types">
+                        <h4>Chakra Nature</h4>
+                        <div class="chakra-natures">
+                            <div class="nature fire" title="Fire Release - Passion">
+                                <span class="nature-icon">🔥</span>
+                                <span class="nature-name">Katon</span>
+                            </div>
+                            <div class="nature lightning" title="Lightning Release - Speed">
+                                <span class="nature-icon">⚡</span>
+                                <span class="nature-name">Raiton</span>
+                            </div>
+                            <div class="nature wind" title="Wind Release - Precision">
+                                <span class="nature-icon">💨</span>
+                                <span class="nature-name">Futon</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-container">
+                <h3>Ninja Stats</h3>
+                <div class="stats-grid">
+                    <div class="stat-row">
+                        <span class="stat-name">Ninjutsu (Coding)</span>
+                        <div class="bar-container">
+                            <div class="bar-bg"></div>
+                            <div class="bar-fill" style="--width: 90%">
+                                <div class="bar-glow"></div>
+                            </div>
+                            <span class="stat-number">90</span>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-name">Taijutsu (Design)</span>
+                        <div class="bar-container">
+                            <div class="bar-bg"></div>
+                            <div class="bar-fill" style="--width: 85%">
+                                <div class="bar-glow"></div>
+                            </div>
+                            <span class="stat-number">85</span>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-name">Genjutsu (UI/UX)</span>
+                        <div class="bar-container">
+                            <div class="bar-bg"></div>
+                            <div class="bar-fill" style="--width: 88%">
+                                <div class="bar-glow"></div>
+                            </div>
+                            <span class="stat-number">88</span>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-name">Intelligence</span>
+                        <div class="bar-container">
+                            <div class="bar-bg"></div>
+                            <div class="bar-fill" style="--width: 92%">
+                                <div class="bar-glow"></div>
+                            </div>
+                            <span class="stat-number">92</span>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-name">Chakra (Stamina)</span>
+                        <div class="bar-container">
+                            <div class="bar-bg"></div>
+                            <div class="bar-fill" style="--width: 95%">
+                                <div class="bar-glow"></div>
+                            </div>
+                            <span class="stat-number">95</span>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-name">Speed</span>
+                        <div class="bar-container">
+                            <div class="bar-bg"></div>
+                            <div class="bar-fill" style="--width: 87%">
+                                <div class="bar-glow"></div>
+                            </div>
+                            <span class="stat-number">87</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="total-stats">
+                    <div class="total-box">
+                        <span class="total-label">Total Power</span>
+                        <span class="total-value">537</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3: Missions (Experience) -->
+    <section id="missions" class="page">
+        <div class="missions-container">
+            <h2 class="section-title">Mission Log</h2>
+            <p class="section-subtitle">Completed assignments and ranked missions</p>
+            
+            <div class="mission-filters">
+                <button class="filter-btn active" onclick="filterMissions('all')">All Missions</button>
+                <button class="filter-btn" onclick="filterMissions('s-rank')">S-Rank</button>
+                <button class="filter-btn" onclick="filterMissions('a-rank')">A-Rank</button>
+                <button class="filter-btn" onclick="filterMissions('b-rank')">B-Rank</button>
+            </div>
+            
+            <div class="missions-grid">
+                <div class="mission-card s-rank" data-rank="s-rank">
+                    <div class="mission-header">
+                        <span class="mission-rank">S</span>
+                        <span class="mission-status completed">COMPLETED</span>
+                    </div>
+                    <h3>Enterprise E-Commerce Platform</h3>
+                    <p class="mission-desc">Led the development of a large-scale e-commerce solution handling 1M+ daily users. Implemented microservices architecture and real-time inventory management.</p>
+                    <div class="mission-details">
+                        <span class="client">Client: Hidden Rain Corp</span>
+                        <span class="duration">Duration: 8 months</span>
+                    </div>
+                    <div class="mission-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Redis</span>
+                    </div>
+                </div>
+                
+                <div class="mission-card s-rank" data-rank="s-rank">
+                    <div class="mission-header">
+                        <span class="mission-rank">S</span>
+                        <span class="mission-status completed">COMPLETED</span>
+                    </div>
+                    <h3>AI-Powered Analytics Dashboard</h3>
+                    <p class="mission-desc">Architected real-time data visualization platform with machine learning integration for predictive analytics and automated reporting systems.</p>
+                    <div class="mission-details">
+                        <span class="client">Client: Sand Village Tech</span>
+                        <span class="duration">Duration: 6 months</span>
+                    </div>
+                    <div class="mission-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">AWS</span>
+                    </div>
+                </div>
+                
+                <div class="mission-card a-rank" data-rank="a-rank">
+                    <div class="mission-header">
+                        <span class="mission-rank">A</span>
+                        <span class="mission-status completed">COMPLETED</span>
+                    </div>
+                    <h3>Mobile Banking Application</h3>
+                    <p class="mission-desc">Developed secure cross-platform mobile banking app with biometric authentication and real-time transaction processing.</p>
+                    <div class="mission-details">
+                        <span class="client">Client: Mist Village Bank</span>
+                        <span class="duration">Duration: 5 months</span>
+                    </div>
+                    <div class="mission-tech">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Node.js</span>
+                    </div>
+                </div>
+                
+                <div class="mission-card a-rank" data-rank="a-rank">
+                    <div class="mission-header">
+                        <span class="mission-rank">A</span>
+                        <span class="mission-status completed">COMPLETED</span>
+                    </div>
+                    <h3>Healthcare Management System</h3>
+                    <p class="mission-desc">Built comprehensive patient management system with appointment scheduling, electronic health records, and telemedicine integration.</p>
+                    <div class="mission-details">
+                        <span class="client">Client: Cloud Village Hospital</span>
+                        <span class="duration">Duration: 7 months</span>
+                    </div>
+                    <div class="mission-tech">
+                        <span class="tech-tag">Angular</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                </div>
+                
+                <div class="mission-card b-rank" data-rank="b-rank">
+                    <div class="mission-header">
+                        <span class="mission-rank">B</span>
+                        <span class="mission-status completed">COMPLETED</span>
+                    </div>
+                    <h3>Social Media Marketing Tool</h3>
+                    <p class="mission-desc">Created automated social media scheduling and analytics platform with content calendar and engagement tracking.</p>
+                    <div class="mission-details">
+                        <span class="client">Client: Sound Village Agency</span>
+                        <span class="duration">Duration: 3 months</span>
+                    </div>
+                    <div class="mission-tech">
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">GraphQL</span>
+                        <span class="tech-tag">Prisma</span>
+                    </div>
+                </div>
+                
+                <div class="mission-card b-rank" data-rank="b-rank">
+                    <div class="mission-header">
+                        <span class="mission-rank">B</span>
+                        <span class="mission-status completed">COMPLETED</span>
+                    </div>
+                    <h3>Inventory Management System</h3>
+                    <p class="mission-desc">Developed barcode scanning inventory system with automated reordering and supplier management features.</p>
+                    <div class="mission-details">
+                        <span class="client">Client: Stone Village Logistics</span>
+                        <span class="duration">Duration: 4 months</span>
+                    </div>
+                    <div class="mission-tech">
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">Laravel</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4: Jutsu (Skills) -->
+    <section id="jutsu" class="page">
+        <div class="jutsu-container">
+            <h2 class="section-title">Jutsu Arsenal</h2>
+            <p class="section-subtitle">Techniques and abilities mastered</p>
+            
+            <div class="jutsu-categories">
+                <div class="jutsu-category">
+                    <h3 class="category-title">
+                        <span class="category-icon">🔥</span>
+                        Fire Release (Frontend)
+                    </h3>
+                    <div class="jutsu-grid">
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">⚛️</div>
+                            <h4>React Rasengan</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 95%"></div>
+                            </div>
+                            <span class="mastery-level">Mastered</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🅰️</div>
+                            <h4>Angular Chidori</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="mastery-level">Expert</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🎨</div>
+                            <h4>CSS Genjutsu</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 90%"></div>
+                            </div>
+                            <span class="mastery-level">Mastered</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">⚡</div>
+                            <h4>Vue Lightning</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 80%"></div>
+                            </div>
+                            <span class="mastery-level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="jutsu-category">
+                    <h3 class="category-title">
+                        <span class="category-icon">⚡</span>
+                        Lightning Release (Backend)
+                    </h3>
+                    <div class="jutsu-grid">
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🟢</div>
+                            <h4>Node.js Raikiri</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 92%"></div>
+                            </div>
+                            <span class="mastery-level">Mastered</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🐍</div>
+                            <h4>Python Sage Mode</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 88%"></div>
+                            </div>
+                            <span class="mastery-level">Expert</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🎯</div>
+                            <h4>Django Sharingan</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 82%"></div>
+                            </div>
+                            <span class="mastery-level">Advanced</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">☕</div>
+                            <h4>Java Spring</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 75%"></div>
+                            </div>
+                            <span class="mastery-level">Proficient</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="jutsu-category">
+                    <h3 class="category-title">
+                        <span class="category-icon">💨</span>
+                        Wind Release (Database & Tools)
+                    </h3>
+                    <div class="jutsu-grid">
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🐘</div>
+                            <h4>PostgreSQL Wind</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 90%"></div>
+                            </div>
+                            <span class="mastery-level">Mastered</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🍃</div>
+                            <h4>MongoDB Leaf</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="mastery-level">Expert</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">🐳</div>
+                            <h4>Docker Summoning</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 88%"></div>
+                            </div>
+                            <span class="mastery-level">Expert</span>
+                        </div>
+                        <div class="jutsu-item mastered">
+                            <div class="jutsu-icon">☸️</div>
+                            <h4>Kubernetes Sealing</h4>
+                            <div class="mastery-bar">
+                                <div class="mastery-fill" style="width: 78%"></div>
+                            </div>
+                            <span class="mastery-level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="special-jutsu">
+                <h3>Kekkei Genkai (Unique Abilities)</h3>
+                <div class="kekkei-grid">
+                    <div class="kekkei-item">
+                        <div class="kekkei-circle">
+                            <span>👁️</span>
+                        </div>
+                        <h4>Code Prediction Eye</h4>
+                        <p>Ability to anticipate bugs before they occur</p>
+                    </div>
+                    <div class="kekkei-item">
+                        <div class="kekkei-circle">
+                            <span>🧠</span>
+                        </div>
+                        <h4>Shadow Clone Coding</h4>
+                        <p>Simultaneous multi-tasking across projects</p>
+                    </div>
+                    <div class="kekkei-item">
+                        <div class="kekkei-circle">
+                            <span>⚡</span>
+                        </div>
+                        <h4>Lightning Reflex Debug</h4>
+                        <p>Rapid problem identification and resolution</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5: Contact -->
+    <section id="contact" class="page">
+        <div class="contact-container">
+            <h2 class="section-title">Summon Me</h2>
+            <p class="section-subtitle">Send a message through the ninja network</p>
+            
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3>Village Communication</h3>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <span class="label">Hawk Post (Email)</span>
+                                <span class="value">basant.bhatt@konoha.dev</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <span class="label">Telepathy Jutsu (Phone)</span>
+                                <span class="value">+91 98765 43210</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <span class="label">Current Location</span>
+                                <span class="value">Hidden Leaf Village, Sector 7</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3>Ninja Network</h3>
+                        <div class="social-grid">
+                            <a href="#" class="social-item">
+                                <span class="social-icon">💼</span>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-item">
+                                <span class="social-icon">🐙</span>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="social-item">
+                                <span class="social-icon">🐦</span>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-item">
+                                <span class="social-icon">📸</span>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="Enter your ninja name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Hawk Post Address</label>
+                            <input type="email" id="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="rank">Your Rank</label>
+                            <select id="rank">
+                                <option value="genin">Genin (Junior)</option>
+                                <option value="chuunin">Chuunin (Mid-level)</option>
+                                <option value="jonin">Jonin (Senior)</option>
+                                <option value="kage">Kage (Executive)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mission Details</label>
+                            <textarea id="message" rows="5" required placeholder="Describe your mission requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <div class="btn-chakra-flow"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
